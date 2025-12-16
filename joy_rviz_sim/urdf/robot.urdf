@@ -1,0 +1,15 @@
+<?xml version="1.0"?>
+<robot name="joy_robot">
+
+  <link name="base_link">
+    <visual>
+      <geometry>
+        <box size="0.4 0.3 0.15"/>
+      </geometry>
+      <material name="blue">
+        <color rgba="0.1 0.1 0.8 1"/>
+      </material>
+    </visual>
+  </link>
+
+</robot>
